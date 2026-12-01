@@ -43,7 +43,10 @@ For code and merge reviews:
    unfamiliar abbreviations. Introduce findings where they occur, rather than
    ordering them by severity.
 3. Number findings sequentially and keep those numbers consistent in follow-up
-   responses. For each finding, state its severity and explain a concrete
+   responses. Label each finding as **New issue** (introduced by the reviewed
+   changes) or **Pre-existing issue** (already present before those changes).
+   Verify this against the review baseline; if the origin cannot be determined,
+   label it **Origin uncertain** and explain why. For each finding, state its severity and explain a concrete
    scenario: what triggers it, what the code currently does, what it should do,
    and how the difference affects the user or next component. Finish with a
    concrete suggested fix. Use a small example when it makes the issue easier
