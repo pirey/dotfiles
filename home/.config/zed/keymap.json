@@ -62,8 +62,24 @@
   {
     "context": "Workspace",
     "bindings": {
-      "cmd-ctrl-t": "workspace::NewCenterTerminal",
-      "ctrl-cmd-p": "projects::OpenRecent"
+      "ctrl-cmd-p": "projects::OpenRecent",
+      "ctrl-g l": "git_panel::ActivateHistoryTab",
+      "ctrl-g s": "git_panel::ActivateChangesTab",
+      "ctrl-g g": "git_graph::Open",
+      "ctrl-g f": "git::FileHistory"
+    }
+  },
+  {
+    "context": "Workspace && !GitPanel",
+    "bindings": {
+      "ctrl-g l": [
+        "workspace::SendKeystrokes",
+        "ctrl-shift-g cmd-2"
+      ],
+      "ctrl-g s": [
+        "workspace::SendKeystrokes",
+        "ctrl-shift-g cmd-1"
+      ]
     }
   }
 ]
