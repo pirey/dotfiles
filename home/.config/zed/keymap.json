@@ -8,8 +8,6 @@
 [
   {
     "bindings": {
-      // the native cmd-j is buggy and sometimes lost app focus
-      "cmd-j": "terminal_panel::Toggle",
       "cmd-l": "workspace::ToggleLeftDock",
       "ctrl-shift-tab": "pane::ActivatePreviousItem",
       "ctrl-tab": "pane::ActivateNextItem",
