@@ -33,6 +33,7 @@ local mason = {
       "blade-formatter",
       "stylua",
       "gopls",
+      "rust-analyzer",
       "elm-language-server",
       "elm-format",
     }
@@ -209,6 +210,7 @@ local lspconfig = {
       "vtsls",
       "cssls",
       "gopls",
+      "rust_analyzer",
       "clangd",
       "elmls",
     })
