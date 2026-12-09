@@ -29,6 +29,10 @@ vim.keymap.set({ "n", "v" }, "j", "gj")
 vim.keymap.set({ "n", "v" }, "k", "gk")
 
 -- navigation
+vim.keymap.set("i", "<C-f>", "<Right>", { desc = "Move right" })
+vim.keymap.set("i", "<C-b>", "<Left>", { desc = "Move left" })
+vim.keymap.set("i", "<C-a>", "<Home>", { desc = "Move to start of line" })
+vim.keymap.set("i", "<C-e>", "<End>", { desc = "Move to end of line" })
 vim.keymap.set("c", "<C-j>", "<Down>", { noremap = true })
 vim.keymap.set("c", "<C-k>", "<Up>", { noremap = true })
 vim.keymap.set({ "n", "i", "t" }, [[<C-\><C-\>]], [[<c-\><c-n>]], {
