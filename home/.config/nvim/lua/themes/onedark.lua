@@ -1,6 +1,12 @@
 return {
   src = "navarasu/onedark.nvim",
   config = function()
+    require("onedark").setup({
+      colors = {
+        bg0 = "#21252b", -- Match Ghostty's Atom One Dark background.
+      },
+    })
+
     local onedark_group = vim.api.nvim_create_augroup("CustomOnedark", { clear = true })
     vim.api.nvim_create_autocmd("ColorScheme", {
       group = onedark_group,
@@ -34,7 +40,7 @@ return {
         vim.api.nvim_set_hl(0, "@org.checkbox.checked", { link = "String" })
         vim.api.nvim_set_hl(0, "@org.keyword.done", { fg = "#98c379", bold = true })
 
-        local float_bg = c.bg
+        local float_bg = c.bg0
         local float_fg = c.fg
         local float_border = c.bg3
 

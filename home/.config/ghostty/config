@@ -6,6 +6,7 @@
 # jump split: cmd+] and cmd+[ (macOS)
 
 # theme = dark:iceberg,light:iceberg light
+theme = dark:"Atom One Dark",light:"Atom One Light"
 
 # font-size = 13.5
 # font-family = "IoskeleyMono Nerd Font"
