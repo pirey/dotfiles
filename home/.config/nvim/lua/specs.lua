@@ -1041,6 +1041,7 @@ local conform = {
       formatters_by_ft = {
         swift = { "swiftformat" },
         go = { "gofmt" },
+        rust = { "rustfmt" },
         lua = { "stylua" },
         php = { "php_cs_fixer" },
         blade = { "blade-formatter" },
