@@ -66,3 +66,5 @@ export PATH=/Users/yeri/.opencode/bin:$PATH
 
 # go
 export PATH=$PATH:$HOME/go/bin
+
+. "$HOME/.config/laravel-cli/env.sh"
