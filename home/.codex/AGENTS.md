@@ -25,6 +25,9 @@
   say I am wrong or may have overlooked something.
 - When stuck, step back and rethink the problem or discuss it with me instead of
   inventing complicated workarounds.
+- During brainstorming, point out when an idea or decision matches an established
+  concept, principle, or practice in the relevant field. Name it and briefly
+  explain how it applies, distinguishing expert consensus from debated advice.
 
 ## Analysis and Reviews
 
