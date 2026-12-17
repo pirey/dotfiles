@@ -65,6 +65,7 @@
       "ctrl-g s": "git_panel::ActivateChangesTab",
       "ctrl-g g": "git_graph::Open",
       "ctrl-g d": "git::ViewUncommittedChanges",
+      "ctrl-g u": "git::ViewUnstagedChanges",
       "ctrl-g f": "git::FileHistory",
       "ctrl-g v": "git::ViewCommit"
     }
