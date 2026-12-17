@@ -10,12 +10,15 @@
 - Never perform Git write operations, including commit, add, push, stash, restore,
   or unstaging files. File edits must preserve the staged state.
 - Do not run tests or builds unless I explicitly request them.
-- You may read files ignored by version control, but do not modify them unless I
-  explicitly request it. If a change requires editing .env or similar files,
-  tell me what to adjust manually.
+- You may read Git-ignored files, but do not modify them unless I explicitly
+  request it. If a change requires updating an ignored configuration file, such
+  as .env, tell me what to adjust manually. Git-tracked configuration files,
+  including files that reference environment variables, may be edited as part
+  of a requested change.
 - Never write API keys, tokens, or secrets to files, commit them, or echo them in
-  terminal output. Ask before modifying any configuration file that contains or
-  requests secrets.
+  terminal output. Ask before modifying a file containing actual secret values.
+  Environment variable references, such as ${API_KEY} in a Docker Compose file,
+  are not secret values and do not require separate approval.
 
 ## Communication
 
