@@ -18,7 +18,7 @@
   "agent_servers": {
     "codex-acp": {
       "default_config_options": {
-        "model": "gpt-6.1-sol"
+        "model": "gpt-6-luna"
       },
       "type": "registry"
     }
