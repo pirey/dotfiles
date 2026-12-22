@@ -31,6 +31,8 @@ alias tinker='php artisan tinker'
 
 alias rl='rlwrap --always-readline'
 
+alias nvim='hx'
+alias mvim='command nvim'
 alias v='nvim'
 alias nvi='nvim'
 alias nivm='nvim'
