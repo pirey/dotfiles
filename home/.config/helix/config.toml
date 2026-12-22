@@ -1,5 +1,11 @@
 theme = "poimandres"
 
+[editor]
+cursorline = true
+
+[editor.indent-guides]
+render = true
+
 [editor.file-picker]
 hidden = false
 
