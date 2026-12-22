@@ -3,6 +3,9 @@ theme = "poimandres"
 [editor.file-picker]
 hidden = false
 
+[editor.smart-tab]
+supersede-menu = true
+
 [keys.normal]
 ";" = "command_mode"
 
