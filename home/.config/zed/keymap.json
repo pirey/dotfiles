@@ -15,6 +15,14 @@
       "cmd-]": "workspace::ActivatePaneRight"
     },
   },
+  // Work around Zed losing editor focus after the terminal process exits;
+  // remove this once the issue is fixed upstream.
+  {
+    "context": "Terminal",
+    "bindings": {
+      "ctrl-d": ["workspace::SendKeystrokes", "cmd-j"]
+    }
+  },
   {
     "context": "Editor",
     "bindings": {
