@@ -61,6 +61,10 @@ For code and merge reviews:
    supporting behavior, including unchanged files. Support cross-file claims
    with references to both sides.
 5. If intended behavior is unclear, ask a focused clarification question.
+6. Explicitly state whether the merge request introduces a breaking change or
+   changes existing behavior, and briefly describe the impact.
+7. Call out each newly introduced environment variable, including its purpose
+   and whether it is required or has a default.
 
 Make each finding understandable without requiring me to open the cited files
 or infer missing steps. Explain the causal links explicitly; file references and

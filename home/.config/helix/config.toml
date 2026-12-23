@@ -20,7 +20,7 @@ supersede-menu = true
 f = "@<space>F<C-t>"
 "," = "@<space>/<C-t>"
 "." = "@<space>'"
-w = "@<space>/<C-s><C-t>"
+s = "@<space>s<C-t>"
 b = "@<space>b<C-t>"
 e = "@<space>e<C-t>"
 

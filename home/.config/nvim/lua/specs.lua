@@ -1273,6 +1273,7 @@ setup({
   require("themes.nightfox"),
   require("themes.iceberg"),
   require("themes.tokyonight"),
+  require("themes.poimandres"),
 
   -- EDITING
   jump,
