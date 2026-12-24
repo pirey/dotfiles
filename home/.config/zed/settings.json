@@ -42,6 +42,7 @@
   },
   "vim_mode": true,
   "vim": {
+    "gdefault": true,
     "use_system_clipboard": "never",
   },
   "auto_install_extensions": {
